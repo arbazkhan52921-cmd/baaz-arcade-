@@ -1,0 +1,47 @@
+/* Truck-art theme: deep teal, marigold and rani pink */
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+body{font-family:system-ui,sans-serif;color:#fff7df;background:radial-gradient(#ffc83d22 2px,transparent 3px) 0 0/28px 28px,linear-gradient(#0a5c66,#052a35) fixed;min-height:100dvh;display:flex;flex-direction:column;align-items:center;gap:8px;padding:max(8px,env(safe-area-inset-top)) 8px max(8px,env(safe-area-inset-bottom));user-select:none;text-align:center}
+header{width:min(100%,540px);display:flex;justify-content:space-between;align-items:center;gap:6px}
+h1{font:italic 900 1.35rem Georgia,serif;color:#ffc83d;text-shadow:2px 2px #d6246e;white-space:nowrap}
+h2{font:700 1.3rem Georgia,serif}
+button,input{font:700 1rem system-ui;border:2px solid #fff7df;border-radius:12px;padding:9px 12px}
+button{background:#ffc83d;color:#3a1c00;box-shadow:0 4px #a8660a;touch-action:manipulation;cursor:pointer}
+button:active{transform:translateY(3px);box-shadow:0 1px #a8660a}
+button:disabled{opacity:.5}
+.alt{background:#d6246e;color:#fff;box-shadow:0 4px #84103f}
+input{background:#fff7df;color:#222;text-align:center;width:100%}
+main{width:min(100%,540px);display:flex;flex-direction:column;align-items:center;gap:8px}
+.panel{width:min(100%,380px);display:flex;flex-direction:column;align-items:center;gap:12px;background:#063b45;border:4px double #ffc83d;border-radius:28px 6px;padding:18px;box-shadow:0 0 0 5px #d6246e,0 16px 30px #0007}
+#home,#lobby{margin-top:8px}
+.big{width:100%;font-size:1.1rem}
+.grid{display:grid;gap:8px;width:100%}
+#avatars{grid-template-columns:repeat(4,1fr)}
+#avatars button,#chat button{background:#ffffff1f;border-color:#ffffff40;box-shadow:none;color:#fff}
+#avatars button{font-size:1.5rem}
+#avatars .sel{background:#d6246e;border-color:#ffc83d}
+#roomcode{font:900 2.4rem monospace;letter-spacing:5px;width:100%;user-select:text}
+ul{list-style:none;width:100%;display:grid;gap:8px}
+li{padding:9px;border-radius:10px;font-weight:700;border:2px solid #fff7}
+#chips{display:grid;grid-template-columns:1fr 1fr;gap:6px;width:100%}
+.chip{position:relative;padding:5px 8px;border-radius:10px;font-weight:700;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;border:3px solid transparent;opacity:.65}
+.chip.turn{opacity:1;border-color:#fff;box-shadow:0 0 12px #fff}
+.bubble{position:absolute;inset:0;background:#fff;color:#222;display:grid;place-items:center}
+#board{width:min(100%,540px,calc(100dvh - 300px));min-width:260px;aspect-ratio:1;border-radius:8px;border:5px solid #ffc83d;box-shadow:0 0 0 4px #d6246e,0 12px 24px #0008;touch-action:manipulation}
+#msg{min-height:1.3em;font-weight:700;margin-top:4px}
+#dock{display:grid;grid-template-columns:60px 96px 60px;align-items:center;justify-items:center;gap:16px}
+#timer{--p:0;--c:#fff;width:96px;height:96px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(#063b45 62%,transparent 64%),conic-gradient(var(--c) calc(var(--p)*1%),#ffffff25 0)}
+#scene{width:52px;height:52px;perspective:400px}
+#scene.ready{animation:bob .7s infinite alternate;filter:drop-shadow(0 0 10px #ffc83d);cursor:pointer}
+#cube{width:100%;height:100%;position:relative;transform-style:preserve-3d;transform:translateZ(-26px);transition:transform .8s cubic-bezier(.2,.8,.3,1)}
+.face{position:absolute;inset:0;border-radius:11px;background:linear-gradient(135deg,#fff,#ffe7b0);display:grid;grid-template:repeat(3,1fr)/repeat(3,1fr);padding:6px;border:2px solid #d6246e}
+.face i{width:9px;height:9px;border-radius:50%;background:#b01257;place-self:center}
+#chat{grid-template-columns:repeat(5,1fr);position:fixed;bottom:120px;width:min(96vw,420px);background:#063b45;padding:10px;border-radius:14px;border:2px solid #ffc83d;z-index:4}
+#chat button{padding:8px 2px;font-size:.85rem}
+#over,#net{position:fixed;inset:0;background:#031a20d9;display:grid;place-items:center;padding:16px;z-index:5}
+#net{z-index:7;font-weight:700}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#fff7df;color:#a0104a;padding:10px 16px;border-radius:20px;font-weight:700;z-index:9;width:max-content;max-width:90vw}
+#toast:empty{display:none}
+.confetti{position:fixed;top:-40px;font-size:1.8rem;animation:fall 3s linear forwards;z-index:8;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+@keyframes bob{to{transform:translateY(-7px)}}
